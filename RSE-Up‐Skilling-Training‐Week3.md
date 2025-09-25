@@ -1,7 +1,7 @@
-# Week 3: Context‐Aware Prompt Engineering
+# Hands-on: Context‐Aware Prompt Engineering
 
 ## Overview
-Today you'll learn how to effectively communicate with AI coding assistants using a production-like codebase. You'll work with ResearchHub, a scientific data management platform, to fix performance and security issues using AI assistance.
+Today you’ll practice communicating with AI coding assistants in a real-world style codebase. Using ResearchHub, a scientific data management platform, you’ll work on improving performance and addressing security issues with the help of AI.
 
 ## Setup Instructions
 
